@@ -1,5 +1,3 @@
-## Installation
-
 ### Downloading AutoGGUF
 
 To get started with AutoGGUF:
