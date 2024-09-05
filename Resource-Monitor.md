@@ -1,6 +1,6 @@
 AutoGGUF has a CPU/RAM/GPU resource monitor available on the top left area:
 
-![image](https://github.com/user-attachments/assets/70b1959a-5256-4f6d-8d4d-a900530aca1e)
+![image](https://github.com/user-attachments/assets/d8d65aa6-108c-4090-8c36-b2e1a8e90e92)
 
 This allows you to view the current overall CPU utilization, GPU VRAM usage, and system RAM usage.
 
