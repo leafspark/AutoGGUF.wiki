@@ -12,4 +12,4 @@ For more detailed GPU stats, you can also check out the GPU usage and VRAM usage
 
 ![image](https://github.com/user-attachments/assets/d722d7d2-56d6-48f4-9c6d-161f44f56192)
 
-Currently, it doesn't update live, nor does it have an X/Y axis. The data is collected from program startup to the time when you opened the window.
+It updates live, and keeps up to 12 seconds of past usage data. However, it currently lacks an X/Y axis.
